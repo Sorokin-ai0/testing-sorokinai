@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relic Meadow Arena</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Main Game Canvas -->
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- UI Overlay Layer -->
+    <div id="ui-layer" class="hidden">
+        <div class="top-bar">
+            <h2 id="stage-text">Stage 1</h2>
+            <div class="hp-bar-container">
+                <div id="hp-fill"></div>
+            </div>
+            <p class="controls">WASD: Move | Mouse Click: Shoot (Auto-aim towards cursor)</p>
+        </div>
+    </div>
+
+    <!-- Main Menu -->
+    <div id="main-menu" class="overlay menu">
+        <h1>Relic Meadow Arena</h1>
+        <p class="desc">Cleanse the magical relics while surviving the guardians.</p>
+        <button id="start-btn" class="btn">Start Campaign</button>
+    </div>
+
+    <!-- Upgrade Screen -->
+    <div id="upgrade-screen" class="overlay hidden">
+        <h2>Stage Cleared!</h2>
+        <p>Select a gear upgrade to empower your hero:</p>
+        <div class="upgrade-cards">
+            <div class="card" onclick="selectUpgrade('speed')">
+                <h3>Boots of Haste</h3>
+                <p>+15% Movement Speed</p>
+                <small>Helps outrun Elite enemies.</small>
+            </div>
+            <div class="card" onclick="selectUpgrade('dmg')">
+                <h3>Crystal Sword</h3>
+                <p>+25% Projectile Damage</p>
+                <small>Shreds thick armor faster.</small>
+            </div>
+            <div class="card" onclick="selectUpgrade('fire')">
+                <h3>Focus Lens</h3>
+                <p>+20% Attack Rate</p>
+                <small>Provides better swarm control.</small>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>
